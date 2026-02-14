@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 100%;
+    background-color: #FF8500;
+    font-family: "poppins", sans-serif;
+
+}
+.navbar{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 27px;
+    color: white;
+}
+.navbar img{
+    height: 50px;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15%;
+}
+.navbar ul li{
+    padding:   20px;
+    background-color:black;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    
+}
+.hero{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    height: 110vh;
+    position: relative;
+    margin-top: 20px;
+}
+.hero h1{
+    font-size: 19.5pc;
+    color: white;
+}
+.hero #fanta{
+    
+    position: absolute;
+    height: 80vh;
+    z-index: 9;
+}
+.hero #orange-cut{
+    position: absolute;
+    height:50% ;
+    top: -5%;
+    left: 30%;
+    z-index: 1;
+}
+.hero #orange{
+    height: 40%;
+    position: absolute;
+    bottom: 0%;
+    z-index: 10;
+    right: 30%;
+
+}
+.hero #leaf{
+    position: absolute;
+    left: 0;
+    top: 13%;
+    transform: rotate(65deg);
+}
+.hero #leaf2{
+    position:absolute;
+    right: 10%;
+    height: 40%;
+    bottom: -10%;
+    transform: rotate(-80deg);
+    z-index: 1;
+}
+.hero #coconoutleaf{
+    
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 25%;
+}
+.one{
+    height: 100vh;
+    width: 100%;
+    background-color: red;
+    position: relative;
+    display: flex;
+    color: white;
+}
+.left{
+    height: 100%;
+    width: 50%;
+}
+.right{
+    height: 100%;
+    width: 50%;
+}
+.one svg{
+    width: 40%;
+    position: absolute;
+    bottom: -20%;
+    transform: rotateX(70deg);
+
+}
+.right h1{
+    margin-top: 80px;
+    padding: 20px;
+}
+.right p{
+    line-height: 30px;
+    letter-spacing: 4px;
+    font-size: 20px;
+    text-align: justify;
+}
+.two{
+    height: 100vh;
+    width: 100%;
+    background-color: #FF8500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.two .card{
+    height: 90vh;
+    width: 30%;
+    background-color: white;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.orange-cut{
+    position: absolute;
+    height: 50vh;
+    top: -10%;
+}
+.cocacola{
+    height: 80vh;
+    position: absolute;
+
+}
+.pepsi{
+    height: 90vh;
+    position: absolute;
+}
+footer {
+  background: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+
+/* Responsive Navigation (Optional) */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav li {
+    margin: 0.5rem 0;
+  }
+}
